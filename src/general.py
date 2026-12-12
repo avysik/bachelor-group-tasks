@@ -1,7 +1,6 @@
 from diana import Diana
 from azamat import Azamat
 from ainur import Ainur
-from datetime import date,timedelta
 import pandas as pd
 F=pd.read_csv("seed.csv")
 C={}
